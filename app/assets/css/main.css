@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .section-heading {
+    @apply font-heading text-3xl md:text-4xl text-gray-800 leading-tight;
+  }
+  .section-subheading {
+    @apply font-body text-gray-600 mt-3 max-w-2xl text-lg;
+  }
+  .btn-primary {
+    @apply inline-block font-body font-semibold text-sm tracking-wide bg-terra-500 text-white px-7 py-3 rounded hover:bg-terra-600 transition-colors;
+  }
+  .btn-secondary {
+    @apply inline-block font-body font-semibold text-sm tracking-wide border-2 border-terra-500 text-terra-500 px-7 py-3 rounded hover:bg-terra-500 hover:text-white transition-colors;
+  }
+}

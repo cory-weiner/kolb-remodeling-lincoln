@@ -1,0 +1,19 @@
+{
+  "name": "kolb-remodeling-lincoln",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "nuxt": "^3.16.0",
+    "@nuxtjs/tailwindcss": "^6.13.1",
+    "@nuxtjs/sitemap": "^7.6.0",
+    "@nuxtjs/robots": "^5.7.0",
+    "nuxt-site-config": "^3.2.20"
+  }
+}
